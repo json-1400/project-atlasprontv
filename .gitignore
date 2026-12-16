@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+!.env.local.example
+seo-agent/crawl/.venv/
+seo-agent/config/gsc-credentials.json
+seo-agent/reports/*.json
+scripts/.seo-export.json
+.DS_Store
+Thumbs.db
+next-env.d.ts

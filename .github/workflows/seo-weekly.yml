@@ -1,0 +1,44 @@
+name: Weekly SEO & GEO Audit
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  seo-weekly-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Node dependencies & run SEO Gate
+        run: |
+          npm ci
+          npm run seo:gate
+
+      - name: Install Python dependencies & run weekly cycle
+        env:
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          python -m pip install -r seo-agent/crawl/requirements.txt
+          python seo-agent/crawl/run_weekly_cycle.py --dry-run
+
+      - name: Upload SEO Reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-weekly-reports
+          path: seo-agent/reports/*.json

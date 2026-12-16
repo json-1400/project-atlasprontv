@@ -1,0 +1,33 @@
+{
+  "siteUrl": "https://www.atlasprontv.net",
+  "siteName": "Atlas Pro ONTV Net",
+  "language": "fr-FR",
+  "entities": {
+    "organization": {
+      "@id": "https://www.atlasprontv.net/#organization",
+      "name": "Atlas Pro ONTV Net",
+      "url": "https://www.atlasprontv.net",
+      "logoUrl": "https://www.atlasprontv.net/images/og/logo.webp",
+      "email": "contact@atlasprontv.net"
+    },
+    "website": {
+      "@id": "https://www.atlasprontv.net/#website",
+      "name": "Atlas Pro ONTV Net",
+      "url": "https://www.atlasprontv.net",
+      "inLanguage": "fr-FR"
+    },
+    "brand": {
+      "@id": "https://www.atlasprontv.net/#brand",
+      "name": "Atlas Pro ONTV"
+    },
+    "offerCatalog": {
+      "@id": "https://www.atlasprontv.net/#offer-catalog",
+      "name": "Abonnements Atlas Pro ONTV Net"
+    },
+    "authorEditorial": {
+      "@id": "https://www.atlasprontv.net/#author-editorial",
+      "name": "Équipe Technique Atlas Pro ONTV Net",
+      "url": "https://www.atlasprontv.net/support"
+    }
+  }
+}

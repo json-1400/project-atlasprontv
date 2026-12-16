@@ -1,0 +1,18 @@
+{
+  "version": "2026.1",
+  "siteUrl": "https://www.atlasprontv.net",
+  "graphTemplates": {
+    "base": [
+      "https://www.atlasprontv.net/#organization",
+      "https://www.atlasprontv.net/#website"
+    ],
+    "home": ["Organization", "WebSite", "WebPage", "ItemList", "FAQPage"],
+    "collection": ["Organization", "WebSite", "CollectionPage", "ItemList", "BreadcrumbList"],
+    "product": ["Organization", "WebSite", "WebPage", "Product", "BreadcrumbList", "FAQPage"],
+    "software": ["Organization", "WebSite", "WebPage", "SoftwareApplication", "BreadcrumbList", "FAQPage"],
+    "article": ["Organization", "WebSite", "WebPage", "Article", "BreadcrumbList", "FAQPage"],
+    "webpage": ["Organization", "WebSite", "WebPage", "BreadcrumbList"]
+  },
+  "forbiddenSchemaTypes": ["AggregateRating"],
+  "notes": "Every JSON-LD @graph must reference @id values defined in entities.json only."
+}

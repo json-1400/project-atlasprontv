@@ -1,0 +1,466 @@
+{
+  "siteUrl": "https://www.atlasprontv.net",
+  "locale": "fr-FR",
+  "routes": [
+    {
+      "path": "/",
+      "silo": "root",
+      "primaryKeyword": "atlas pro ontv",
+      "secondaryKeywords": ["atlas pro iptv", "iptv france", "atlas pro officiel"],
+      "title": "Atlas Pro ONTV Officiel France — Abonnement & APK 2026",
+      "description": "Atlas Pro ONTV Net en France : abonnements 3 à 12 mois dès 20 €, multi-écrans, codes Downloader officiels et guides Smart TV.",
+      "h1": "Atlas Pro ONTV France : Abonnement, Applications et Guides",
+      "schemaType": "home"
+    },
+    {
+      "path": "/abonnements",
+      "silo": "abonnements",
+      "primaryKeyword": "abonnement atlas pro ontv",
+      "secondaryKeywords": ["tarif atlas pro", "acheter atlas pro iptv"],
+      "title": "Abonnements Atlas Pro ONTV — Formules 3, 6 & 12 Mois",
+      "description": "Comparez nos abonnements Atlas Pro ONTV en France : 3 mois à 20 €, 6 mois à 30 €, 12 mois à 40 € et offres multi-écrans.",
+      "h1": "Abonnements Atlas Pro ONTV : Toutes nos Formules",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/abonnements/12-mois",
+      "silo": "abonnements",
+      "primaryKeyword": "abonnement atlas pro 12 mois",
+      "secondaryKeywords": ["atlas pro 1 an 40 euros", "code atlas pro 12 mois"],
+      "title": "Abonnement Atlas Pro ONTV 12 Mois — 40 € (1 Écran)",
+      "description": "Commandez votre abonnement Atlas Pro ONTV 12 mois à 40 € TTC. Paiement par lien sécurisé, livraison par e-mail et WhatsApp.",
+      "h1": "Abonnement Atlas Pro ONTV 12 Mois — 1 Écran (40 €)",
+      "schemaType": "product"
+    },
+    {
+      "path": "/abonnements/6-mois",
+      "silo": "abonnements",
+      "primaryKeyword": "abonnement atlas pro 6 mois",
+      "secondaryKeywords": ["atlas pro 6 mois 30 euros"],
+      "title": "Abonnement Atlas Pro ONTV 6 Mois — 30 € (1 Écran)",
+      "description": "Formule Atlas Pro ONTV 6 mois à 30 € TTC pour 1 appareil. Compatible Android TV, Fire TV Stick, Smart TV via lecteur et PC.",
+      "h1": "Abonnement Atlas Pro ONTV 6 Mois — 1 Écran (30 €)",
+      "schemaType": "product"
+    },
+    {
+      "path": "/abonnements/3-mois",
+      "silo": "abonnements",
+      "primaryKeyword": "abonnement atlas pro 3 mois",
+      "secondaryKeywords": ["test atlas pro 3 mois 20 euros"],
+      "title": "Abonnement Atlas Pro ONTV 3 Mois — 20 € (1 Écran)",
+      "description": "Découvrez Atlas Pro ONTV avec la formule 3 mois à 20 € TTC pour 1 écran. Accès chaînes, replay et VOD sans engagement.",
+      "h1": "Abonnement Atlas Pro ONTV 3 Mois — 1 Écran (20 €)",
+      "schemaType": "product"
+    },
+    {
+      "path": "/abonnements/multi-ecrans",
+      "silo": "abonnements",
+      "primaryKeyword": "atlas pro multi ecrans",
+      "secondaryKeywords": ["iptv 2 ecrans simultanes", "atlas pro famille 12 mois"],
+      "title": "Abonnement Atlas Pro Multi-Écrans 12 Mois (2 à 4 TV)",
+      "description": "Regardez Atlas Pro ONTV en simultané sur 2, 3 ou 4 écrans pendant 12 mois. Formules multi-connexions dès 60 € TTC.",
+      "h1": "Abonnements Atlas Pro Multi-Écrans (12 Mois Uniquement)",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/abonnements/2-ecrans",
+      "silo": "abonnements",
+      "primaryKeyword": "atlas pro 2 ecrans 12 mois",
+      "secondaryKeywords": ["abonnement iptv 2 ecrans 60 euros"],
+      "title": "Atlas Pro ONTV 2 Écrans — Abonnement 12 Mois (60 €)",
+      "description": "Profitez d'Atlas Pro ONTV sur 2 appareils simultanés pendant 12 mois pour 60 € TTC. Idéal TV du salon et chambre.",
+      "h1": "Abonnement Atlas Pro ONTV 2 Écrans — 12 Mois (60 €)",
+      "schemaType": "product"
+    },
+    {
+      "path": "/abonnements/3-ecrans",
+      "silo": "abonnements",
+      "primaryKeyword": "atlas pro 3 ecrans 12 mois",
+      "secondaryKeywords": ["abonnement iptv 3 ecrans 80 euros"],
+      "title": "Atlas Pro ONTV 3 Écrans — Abonnement 12 Mois (80 €)",
+      "description": "Formule Atlas Pro ONTV 3 connexions simultanées pour 12 mois à 80 € TTC. Livraison rapide des identifiants par e-mail.",
+      "h1": "Abonnement Atlas Pro ONTV 3 Écrans — 12 Mois (80 €)",
+      "schemaType": "product"
+    },
+    {
+      "path": "/abonnements/4-ecrans",
+      "silo": "abonnements",
+      "primaryKeyword": "atlas pro 4 ecrans 12 mois",
+      "secondaryKeywords": ["abonnement iptv 4 ecrans 100 euros"],
+      "title": "Atlas Pro ONTV 4 Écrans — Abonnement 12 Mois (100 €)",
+      "description": "L'offre foyer complète : Atlas Pro ONTV 4 écrans simultanés sur 12 mois à 100 € TTC. Compatible Smart TV, boîtiers et mobiles.",
+      "h1": "Abonnement Atlas Pro ONTV 4 Écrans — 12 Mois (100 €)",
+      "schemaType": "product"
+    },
+    {
+      "path": "/abonnements/prolongation",
+      "silo": "abonnements",
+      "primaryKeyword": "renouveler abonnement atlas pro",
+      "secondaryKeywords": ["prolongation code atlas pro", "renouvellement sans compte"],
+      "title": "Prolongation & Renouvellement Atlas Pro ONTV sans Compte",
+      "description": "Renouvelez votre abonnement Atlas Pro ONTV directement sans connexion à un espace client. Choisissez votre durée en 1 minute.",
+      "h1": "Prolongation Atlas Pro ONTV : Renouveler sans Espace Client",
+      "schemaType": "webpage"
+    },
+    {
+      "path": "/applications",
+      "silo": "applications",
+      "primaryKeyword": "applications atlas pro ontv",
+      "secondaryKeywords": ["telecharger atlas pro apk", "code downloader atlas pro"],
+      "title": "Applications Atlas Pro — Codes Downloader & Lecteurs 2026",
+      "description": "Retrouvez tous les codes Downloader officiels Atlas Pro ONTV (v4.0.2), Max (v7.0.0), 9X (v9.8.0), IBO, PC Windows et iOS.",
+      "h1": "Applications Atlas Pro : Versions et Codes Downloader 2026",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/applications/ontv-apk",
+      "silo": "applications",
+      "primaryKeyword": "atlas pro ontv apk",
+      "secondaryKeywords": ["downloader 822648", "atlas pro ontv v4.0.2"],
+      "title": "Atlas Pro ONTV APK v4.0.2 — Code Downloader 822648",
+      "description": "Installez Atlas Pro ONTV APK v4.0.2 (2026) via le code Downloader 822648 sur Android TV, Fire TV Stick et box Android.",
+      "h1": "Atlas Pro ONTV APK v4.0.2 (2026) : Code Downloader 822648",
+      "schemaType": "software"
+    },
+    {
+      "path": "/applications/max-apk",
+      "silo": "applications",
+      "primaryKeyword": "atlas pro max apk",
+      "secondaryKeywords": ["downloader 388685", "atlas pro max v7.0.0"],
+      "title": "Atlas Pro Max APK v7.0.0 — Code Downloader 388685",
+      "description": "Guide complet Atlas Pro Max APK v7.0.0 : code Downloader 388685 (miroir 999217), compatibilité Android et activation par code.",
+      "h1": "Atlas Pro Max APK v7.0.0 : Code Downloader 388685",
+      "schemaType": "software"
+    },
+    {
+      "path": "/applications/9x-apk",
+      "silo": "applications",
+      "primaryKeyword": "atlas pro 9x apk",
+      "secondaryKeywords": ["downloader 4858164", "atlas pro 9x v9.8.0"],
+      "title": "Atlas Pro 9X APK v9.8.0 — Code Downloader 4858164",
+      "description": "Téléchargez Atlas Pro 9X APK v9.8.0 via Downloader 4858164 (miroir 1003269) sur Android TV, Google TV et Fire TV Stick.",
+      "h1": "Atlas Pro 9X APK v9.8.0 : Code Downloader 4858164",
+      "schemaType": "software"
+    },
+    {
+      "path": "/applications/ibo-apk",
+      "silo": "applications",
+      "primaryKeyword": "ibo player atlas pro",
+      "secondaryKeywords": ["downloader 2681120", "ibo player mac"],
+      "title": "IBO Player v3.8.0 — Code Downloader 2681120 & Smart TV",
+      "description": "Configurez IBO Player v3.8.0 (Downloader 2681120, miroir 135290) sur Android ou via l'adresse MAC sur Smart TV Samsung et LG.",
+      "h1": "IBO Player v3.8.0 : Code Downloader 2681120 et Activation MAC",
+      "schemaType": "software"
+    },
+    {
+      "path": "/applications/pc-windows",
+      "silo": "applications",
+      "primaryKeyword": "atlas pro pc windows",
+      "secondaryKeywords": ["atlas pro windows v2.4.1", "iptv sur pc"],
+      "title": "Atlas Pro sur PC Windows (v2.4.1) — Installation & Lecteurs",
+      "description": "Regardez Atlas Pro ONTV sur PC Windows 10 et 11 avec l'application v2.4.1 ou via identifiants Xtream sur lecteur Windows.",
+      "h1": "Atlas Pro sur PC Windows (v2.4.1) : Guide d'Utilisation",
+      "schemaType": "software"
+    },
+    {
+      "path": "/applications/apple-ios",
+      "silo": "applications",
+      "primaryKeyword": "atlas pro iphone ios apple tv",
+      "secondaryKeywords": ["iptv app store iphone", "xtream ios atlas pro"],
+      "title": "Atlas Pro sur iPhone, iPad & Apple TV — Lecteurs App Store",
+      "description": "Les fichiers APK ne fonctionnent pas sur iOS : utilisez un lecteur App Store compatible Xtream Codes ou M3U avec votre accès Atlas Pro.",
+      "h1": "Atlas Pro sur iPhone, iPad et Apple TV (Lecteurs iOS)",
+      "schemaType": "software"
+    },
+    {
+      "path": "/guides",
+      "silo": "guides",
+      "primaryKeyword": "guides installation atlas pro",
+      "secondaryKeywords": ["tutoriel atlas pro ontv", "aide depannage iptv"],
+      "title": "Guides & Dépannage Atlas Pro ONTV — Tutoriels Complets 2026",
+      "description": "20 tutoriels pratiques Atlas Pro ONTV : installation Smart TV, Fire TV, Android TV, dépannage codes, buffering et comparatifs.",
+      "h1": "Guides d'Installation et Dépannage Atlas Pro ONTV",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/guides/categorie/smart-tv-boitiers",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro smart tv",
+      "secondaryKeywords": ["tuto samsung lg fire tv", "installation box android"],
+      "title": "Installation Smart TV & Boîtiers — Guides Atlas Pro ONTV",
+      "description": "Tous nos tutoriels pour installer Atlas Pro sur Samsung Tizen, LG webOS, Fire TV Stick, Android TV, Freebox, TV TCL et PC.",
+      "h1": "Guides Smart TV et Boîtiers Streaming Atlas Pro",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/guides/categorie/depannage",
+      "silo": "guides",
+      "primaryKeyword": "depannage atlas pro ontv",
+      "secondaryKeywords": ["erreur connexion serveur", "code invalide atlas pro"],
+      "title": "Dépannage & Erreurs Atlas Pro ONTV — Solutions Rapides",
+      "description": "Résolvez les erreurs fréquentes Atlas Pro : connexion serveur impossible, code invalide, écran noir, crash ou chaînes manquantes.",
+      "h1": "Guides de Dépannage et Erreurs Atlas Pro ONTV",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/guides/categorie/qualite-4k-chaines",
+      "silo": "guides",
+      "primaryKeyword": "qualite 4k chaines atlas pro",
+      "secondaryKeywords": ["eviter buffering iptv", "dns 1.1.1.1 atlas pro"],
+      "title": "Qualité 4K, DNS & Bouquets — Guides Atlas Pro ONTV",
+      "description": "Optimisez votre débit IPTV avec le DNS 1.1.1.1 et découvrez la structure des bouquets TV et catalogues VOD Atlas Pro.",
+      "h1": "Qualité 4K, Stabilité DNS et Bouquets Atlas Pro",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/guides/categorie/comparatifs",
+      "silo": "guides",
+      "primaryKeyword": "comparatif atlas pro ontv max",
+      "secondaryKeywords": ["meilleur iptv france 2026", "alternatives tv non compatible"],
+      "title": "Comparatifs & Avis Atlas Pro ONTV 2026 — Quel Choix ?",
+      "description": "Comparatifs transparents : Atlas Pro ONTV vs Max, critères pour choisir en France en 2026 et alternatives pour TV non compatible.",
+      "h1": "Comparatifs et Conseils d'Achat Atlas Pro 2026",
+      "schemaType": "collection"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-samsung-smart-tv",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro samsung smart tv",
+      "secondaryKeywords": ["atlas pro tizen os", "ibo player samsung tv"],
+      "title": "Installer Atlas Pro sur Samsung Smart TV (Tizen OS) 2026",
+      "description": "Samsung Tizen ne lit pas les APK : installez Atlas Pro via un lecteur du store (IBO, HOT, Smart IPTV) ou un boîtier HDMI.",
+      "h1": "Comment Installer Atlas Pro sur Samsung Smart TV (Tizen)",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-lg-smart-tv",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro lg smart tv",
+      "secondaryKeywords": ["atlas pro webos", "lecteur iptv lg content store"],
+      "title": "Installer Atlas Pro sur LG Smart TV (webOS) — Guide 2026",
+      "description": "LG webOS n'accepte pas les APK Android : utilisez IBO Player / HOT Player depuis le LG Store ou branchez un stick HDMI.",
+      "h1": "Comment Installer Atlas Pro sur LG Smart TV (webOS)",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-fire-tv-stick",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro fire tv stick",
+      "secondaryKeywords": ["downloader fire stick 822648", "atlas pro amazon fire tv"],
+      "title": "Installer Atlas Pro sur Fire TV Stick (Downloader 822648)",
+      "description": "Guide étape par étape pour installer Atlas Pro ONTV v4.0.2 sur Amazon Fire TV Stick via Downloader 822648 en 3 minutes.",
+      "h1": "Installer Atlas Pro ONTV sur Amazon Fire TV Stick",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-android-tv",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro android tv",
+      "secondaryKeywords": ["google tv atlas pro", "sony philips android tv iptv"],
+      "title": "Installer Atlas Pro sur Android TV & Google TV — Tuto 2026",
+      "description": "Installez l'APK officielle Atlas Pro ONTV v4.0.2 (code 822648) sur votre téléviseur Android TV ou Google TV Sony, Philips ou Xiaomi.",
+      "h1": "Installer Atlas Pro sur Android TV et Google TV",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-box-android",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro box android",
+      "secondaryKeywords": ["xiaomi mi box atlas pro", "nvidia shield iptv"],
+      "title": "Installer Atlas Pro sur Box Android (Mi Box, Shield, Formuler)",
+      "description": "Procédure complète pour installer Atlas Pro ONTV ou Max sur votre box Android TV (Xiaomi, Nvidia Shield, Formuler) via Downloader.",
+      "h1": "Installer Atlas Pro sur Box Android (Shield, Mi Box, Formuler)",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-tv-tcl",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro tv tcl",
+      "secondaryKeywords": ["tcl google tv downloader", "tcl roku alternatives"],
+      "title": "Installer Atlas Pro sur TV TCL (Google TV ou Roku/Saphi)",
+      "description": "Selon le système de votre TV TCL (Google TV avec APK 822648 ou système fermé), suivez la méthode exacte d'installation Atlas Pro.",
+      "h1": "Comment Installer Atlas Pro sur une TV TCL",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-freebox",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro freebox",
+      "secondaryKeywords": ["freebox pop delta iptv", "atlas pro player pop"],
+      "title": "Installer Atlas Pro sur Freebox (Pop, Ultra, Delta, Mini 4K)",
+      "description": "Freebox Pop et Mini 4K tournent sous Android TV (APK 822648). Découvrez comment installer Atlas Pro selon votre modèle Freebox.",
+      "h1": "Installer Atlas Pro sur Freebox Pop, Mini 4K, Delta et Ultra",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/installer-atlas-pro-pc-windows",
+      "silo": "guides",
+      "primaryKeyword": "installer atlas pro pc windows 11",
+      "secondaryKeywords": ["regarder atlas pro ordinateur", "windows v2.4.1 iptv"],
+      "title": "Installer Atlas Pro sur PC Windows 10 & 11 — Guide 2026",
+      "description": "Utilisez Atlas Pro sur PC Windows avec le client v2.4.1 ou un lecteur Xtream Codes / M3U compatible sans émulateur lourd.",
+      "h1": "Comment Installer et Regarder Atlas Pro sur PC Windows",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/connexion-serveur-impossible-atlas-pro",
+      "silo": "guides",
+      "primaryKeyword": "connexion serveur impossible atlas pro",
+      "secondaryKeywords": ["atlas pro ne se connecte pas", "erreur reseau iptv"],
+      "title": "Connexion au Serveur Impossible Atlas Pro — 6 Solutions",
+      "description": "Erreur « Connexion au serveur impossible » sur Atlas Pro ? Vérifiez DNS 1.1.1.1, version v4.0.2, cache et blocage FAI en 5 minutes.",
+      "h1": "Corriger « Connexion au Serveur Impossible » sur Atlas Pro",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/code-invalide-details-non-valides-dns",
+      "silo": "guides",
+      "primaryKeyword": "code invalide details non valides atlas pro",
+      "secondaryKeywords": ["pin 12 chiffres smarters pro", "erreur authentification iptv"],
+      "title": "Code Invalide / « Détails Non Valides » Atlas Pro — Diagnostic",
+      "description": "Pourquoi Atlas Pro affiche « Code invalide » ou « Détails non valides » ? Rappel PIN 12 chiffres vs Smarters Pro, casse et DNS.",
+      "h1": "Résoudre « Code Invalide » ou « Détails Non Valides »",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/code-atlas-pro-expire-renouveler",
+      "silo": "guides",
+      "primaryKeyword": "code atlas pro expire",
+      "secondaryKeywords": ["prolonger abonnement expire", "verifier validite code"],
+      "title": "Code Atlas Pro Expiré — Comment Vérifier et Renouveler",
+      "description": "Votre code Atlas Pro affiche expiré ? Vérifiez la date d'échéance et prolongez sans compte client en quelques clics.",
+      "h1": "Code Atlas Pro Expiré : Diagnostic et Prolongation Rapide",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/ecran-noir-chargement-infini-atlas-pro",
+      "silo": "guides",
+      "primaryKeyword": "ecran noir atlas pro chargement infini",
+      "secondaryKeywords": ["chaine tourne en boucle iptv", "decodeur materiel logiciel"],
+      "title": "Écran Noir ou Chargement Infini Atlas Pro — Solutions",
+      "description": "Écran noir avec son ou roue qui tourne sur Atlas Pro ? Changez le lecteur interne (EXO/VLC), le format MPEGTS/HLS et le DNS.",
+      "h1": "Corriger l'Écran Noir et le Chargement Infini sur Atlas Pro",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/chaines-manquantes-actualiser-playlist",
+      "silo": "guides",
+      "primaryKeyword": "chaines manquantes atlas pro",
+      "secondaryKeywords": ["actualiser playlist iptv", "epg manquant atlas pro"],
+      "title": "Chaînes Manquantes ou VOD Vide — Actualiser Atlas Pro",
+      "description": "Des chaînes ou films manquent dans votre bouquet Atlas Pro ? Forcer l'actualisation des contenus et vérifier le contrôle parental.",
+      "h1": "Chaînes ou VOD Manquantes : Actualiser Votre Playlist",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/application-atlas-pro-plante-crash",
+      "silo": "guides",
+      "primaryKeyword": "application atlas pro plante crash",
+      "secondaryKeywords": ["atlas pro se ferme tout seul", "vider cache apk tv"],
+      "title": "Application Atlas Pro qui Plante ou Crash — Correctifs",
+      "description": "Votre application Atlas Pro se ferme toute seule sur TV ou Fire Stick ? Videz le cache, libérez du stockage et passez en v4.0.2.",
+      "h1": "Réparer l'Application Atlas Pro qui Plante ou Redémarre",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/retrouver-entrer-code-apres-mise-a-jour",
+      "silo": "guides",
+      "primaryKeyword": "retrouver code atlas pro apres mise a jour",
+      "secondaryKeywords": ["remettre code actif", "suivi commande atlas pro"],
+      "title": "Retrouver et Ressaisir son Code Atlas Pro après Mise à Jour",
+      "description": "Suite à une mise à jour APK, votre code a disparu ? Retrouvez vos identifiants dans votre e-mail ou via /suivi et reconnectez-vous.",
+      "h1": "Retrouver et Entrer Votre Code Atlas Pro après Mise à Jour",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/eviter-buffering-coupures-dns-1-1-1-1",
+      "silo": "guides",
+      "primaryKeyword": "eviter buffering coupures atlas pro dns",
+      "secondaryKeywords": ["optimiser iptv dns 1.1.1.1", "coupures soir match"],
+      "title": "Réduire le Buffering et les Coupures avec DNS 1.1.1.1",
+      "description": "Optimisez la fluidité de vos flux HD/4K le soir : passez en Ethernet, configurez DNS Cloudflare 1.1.1.1 et ajustez le tampon.",
+      "h1": "Limiter les Coupures et le Buffering avec le DNS 1.1.1.1",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/liste-bouquets-chaines-vod-atlas-pro",
+      "silo": "guides",
+      "primaryKeyword": "liste bouquets chaines vod atlas pro",
+      "secondaryKeywords": ["chaines francaises atlas pro", "catalogue films series"],
+      "title": "Bouquets TV, Sport & Catalogue VOD Atlas Pro — Aperçu 2026",
+      "description": "Découvrez l'organisation des bouquets France, cinéma, sport, documentaires, jeunesse, replay EPG et VOD d'Atlas Pro ONTV.",
+      "h1": "Organisation des Bouquets TV et du Catalogue VOD Atlas Pro",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/atlas-pro-ontv-vs-atlas-pro-max",
+      "silo": "guides",
+      "primaryKeyword": "atlas pro ontv vs atlas pro max",
+      "secondaryKeywords": ["difference ontv 822648 max 388685", "quelle apk choisir"],
+      "title": "Atlas Pro ONTV vs Atlas Pro Max — Comparatif Technique 2026",
+      "description": "Comparaison factuelle entre Atlas Pro ONTV v4.0.2 (Downloader 822648) et Atlas Pro Max v7.0.0 (388685) : interface, lecteurs et usage.",
+      "h1": "Atlas Pro ONTV vs Atlas Pro Max : Lequel Choisir ?",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/meilleur-abonnement-iptv-france-2026-avis",
+      "silo": "guides",
+      "primaryKeyword": "meilleur abonnement iptv france 2026 avis",
+      "secondaryKeywords": ["criteres choix iptv stable", "avis atlas pro ontv"],
+      "title": "Critères d'un Bon Abonnement IPTV en France en 2026",
+      "description": "Comment évaluer objectivement un abonnement IPTV en France en 2026 : compatibilité matérielle, support francophone et transparence.",
+      "h1": "Comment Choisir un Abonnement IPTV en France en 2026",
+      "schemaType": "article"
+    },
+    {
+      "path": "/guides/alternatives-tv-non-compatible-apk",
+      "silo": "guides",
+      "primaryKeyword": "alternatives tv non compatible apk",
+      "secondaryKeywords": ["fire tv stick vs android box", "samsung lg sans apk"],
+      "title": "TV Non Compatible APK (Samsung/LG) — Meilleures Alternatives",
+      "description": "Votre TV bloque les fichiers APK ? Comparez les lecteurs Smart TV (IBO/HOT) et les boîtiers HDMI externes dès 30–50 €.",
+      "h1": "Alternatives pour Regarder Atlas Pro sur une TV Sans APK",
+      "schemaType": "article"
+    },
+    {
+      "path": "/support",
+      "silo": "support",
+      "primaryKeyword": "support atlas pro ontv",
+      "secondaryKeywords": ["contact atlas pro", "aide installation code"],
+      "title": "Support Client & Assistance Technique — Atlas Pro ONTV Net",
+      "description": "Besoin d'aide pour une commande, un renouvellement ou une configuration TV ? Ouvrez un ticket auprès de notre équipe francophone.",
+      "h1": "Support Client Atlas Pro ONTV Net",
+      "schemaType": "webpage"
+    },
+    {
+      "path": "/cgv",
+      "silo": "legal",
+      "primaryKeyword": "conditions generales de vente atlas pro",
+      "secondaryKeywords": ["cgv atlasprontv.net"],
+      "title": "Conditions Générales de Vente (CGV) — Atlas Pro ONTV Net",
+      "description": "Consultez les conditions générales de vente, modalités de paiement par lien sécurisé et livraison numérique d'Atlas Pro ONTV Net.",
+      "h1": "Conditions Générales de Vente",
+      "schemaType": "webpage"
+    },
+    {
+      "path": "/confidentialite",
+      "silo": "legal",
+      "primaryKeyword": "politique de confidentialite atlas pro",
+      "secondaryKeywords": ["rgpd atlasprontv.net"],
+      "title": "Politique de Confidentialité & RGPD — Atlas Pro ONTV Net",
+      "description": "Informations sur la collecte minimale de données, la sécurité des échanges et vos droits RGPD sur atlasprontv.net.",
+      "h1": "Politique de Confidentialité et Protection des Données",
+      "schemaType": "webpage"
+    },
+    {
+      "path": "/remboursement",
+      "silo": "legal",
+      "primaryKeyword": "politique de remboursement atlas pro",
+      "secondaryKeywords": ["annulation remboursement code"],
+      "title": "Politique de Remboursement & Rétractation — Atlas Pro ONTV Net",
+      "description": "Modalités d'annulation avant activation, assistance technique prioritaire et conditions de remboursement sur atlasprontv.net.",
+      "h1": "Politique de Remboursement et d'Annulation",
+      "schemaType": "webpage"
+    }
+  ]
+}

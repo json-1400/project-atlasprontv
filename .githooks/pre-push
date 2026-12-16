@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "Running Atlas Pro ONTV Net Pre-Push SEO Gate..."
+npm run seo:gate
